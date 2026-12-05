@@ -1,0 +1,86 @@
+{
+  "created_utc": "2026-12-04T17:52:44.817776+00:00",
+  "seed": 42,
+  "sklearn_version": "1.6.1",
+  "data_checks": {
+    "source": "Student Social Media And Mental Health Impact.csv",
+    "raw_rows": 5000,
+    "duplicates_removed": 2,
+    "negative_activity_clipped": 10,
+    "missing_values": 0,
+    "clean_rows": 4998,
+    "target_range": [
+      3.6,
+      9.4
+    ]
+  },
+  "training_rows": 3998,
+  "held_out_test_rows": 1000,
+  "cv_folds": 5,
+  "selection_rule": "lowest training CV mean absolute error",
+  "cross_validation": {
+    "baseline_mean": {
+      "mae_mean": 1.0662,
+      "mae_std": 0.0089,
+      "r2_mean": -0.002
+    },
+    "ridge": {
+      "mae_mean": 0.5272,
+      "mae_std": 0.0099,
+      "r2_mean": 0.7237
+    },
+    "random_forest": {
+      "mae_mean": 0.3693,
+      "mae_std": 0.0126,
+      "r2_mean": 0.8511
+    },
+    "hist_gradient_boosting": {
+      "mae_mean": 0.3934,
+      "mae_std": 0.0108,
+      "r2_mean": 0.8395
+    }
+  },
+  "selected_model": "random_forest",
+  "held_out_test": {
+    "mae": 0.3722,
+    "rmse": 0.4992,
+    "r2": 0.8495,
+    "mean_error": 0.0105,
+    "absolute_error_p90": 0.8192
+  },
+  "held_out_group_errors": {
+    "Gender": {
+      "Female": {
+        "rows": 453,
+        "mae": 0.3699
+      },
+      "Male": {
+        "rows": 547,
+        "mae": 0.3741
+      }
+    },
+    "Stress_Level": {
+      "1": {
+        "rows": 129,
+        "mae": 0.3847
+      },
+      "2": {
+        "rows": 259,
+        "mae": 0.4043
+      },
+      "3": {
+        "rows": 288,
+        "mae": 0.388
+      },
+      "4": {
+        "rows": 324,
+        "mae": 0.3275
+      }
+    }
+  },
+  "training_score_first_quartile": 5.1,
+  "limitations": [
+    "CSV scores are dataset labels, not clinical diagnoses.",
+    "Performance is internal to this CSV; external validation is needed."
+  ]
+}

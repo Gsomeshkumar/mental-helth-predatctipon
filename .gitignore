@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+.pytest_cache/
+speech_models/
+
+# Keep student-level records and notebook outputs on the local machine.
+Student Social Media And Mental Health Impact.csv
+Mental_Health_Score_Prediction.ipynb
+
+# Previous model experiments; the API uses Mental_Health_Education_Model.pkl.
+Mental_Health_CSV_Model.pkl
+Mental_Health_Validated_Model.pkl
+Mental_Health_Model.pkl
